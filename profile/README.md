@@ -1,9 +1,9 @@
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="img/banner-dark.png">
   <img src="img/banner-light.png" width="100%" alt="No Context. Small Mac apps, named after error messages. A grid of HTTP error codes, where 429 and 507 are road signs.">
 </picture>
-
-<br>
+</p>
 
 Each app is named after the error that says what it helps with. Both are free, and work without an account.
 
@@ -49,5 +49,5 @@ You can read [429’s script](https://429.heyalex.dev/install.sh) and [507’s s
 ### Good to know
 
 - **What’s on your Mac stays there.** By themselves, the apps only go online to look for a newer version. 429 can also show your limits on the web and your phone, if you sign in for that.
-- **You press the button.** 507 never clears anything by itself, and what it clears goes to the Trash first.
+- **You press the button.** 507 never clears anything by itself, and it asks before it does.
 - **The code isn’t public,** so there’s none to find here. The apps are on their websites.
