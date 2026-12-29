@@ -16,6 +16,7 @@ const q=new URLSearchParams(location.search),v=q.get('v'),dark=q.get('t')==='dar
 document.body.className=dark?'dark':'light'
 const NC=`<svg viewBox="0 0 660 660" width="100%"><clipPath id="c"><circle cx="330" cy="330" r="262"/></clipPath><circle cx="330" cy="330" r="330" fill="#fff"/><circle cx="330" cy="330" r="284" fill="none" stroke="#111215" stroke-width="44"/><g clip-path="url(#c)"><g fill="#111215" transform="translate(330 330) rotate(-45)"><rect x="-300" y="-120" width="600" height="36"/><rect x="-300" y="-52" width="600" height="36"/><rect x="-300" y="16" width="600" height="36"/><rect x="-300" y="84" width="600" height="36"/></g></g></svg>`
 const S429=`<img src="429.svg" width="100%" style="display:block">`
+const S410=`<img src="410.svg" width="100%" style="display:block">`
 const S507=`<svg viewBox="0 0 800 800" width="100%" style="display:block"><g transform="translate(400 400) rotate(45)"><rect x="-276" y="-276" width="552" height="552" rx="60" fill="#FABD05"/><rect x="-244" y="-244" width="488" height="488" rx="44" fill="none" stroke="#111215" stroke-width="16"/></g><text x="400" y="500" text-anchor="middle" font-family="SF" font-weight="900" style="font-stretch:72%" font-size="280" fill="#111215">507</text></svg>`
 const S406=`<img src="406.png" width="100%" style="display:block;image-rendering:pixelated">`
 const add=h=>document.body.insertAdjacentHTML('beforeend',h)
@@ -46,7 +47,7 @@ if(v==='codes'){
   const n=[...Array(19).keys()].map(i=>400+i).concat([421,422,423,424,425,426,428,429,431,451,500,501,502,503,504,505,506,507,508,510,511])
   const x0=386,cw=57,y0=36,ch=47
   n.forEach((k,i)=>{const x=x0+(i%8)*cw,y=y0+(i/8|0)*ch
-    if(k===429)add(sign(S429,x,y,62));else if(k===507)add(sign(S507,x,y,72));else if(k===406)add(`<div style="position:absolute;left:${x-28}px;top:${y-26}px;width:63px${dark?';filter:'+['1.5px 0','-1.5px 0','0 1.5px','0 -1.5px'].map(d=>`drop-shadow(${d} 0 #8b8d96)`).join(' '):''}">${S406}</div>`)
+    if(k===429)add(sign(S429,x,y,62));else if(k===410)add(`<div class=sign style="left:${x-30}px;top:${y-33}px;width:60px">${S410}</div>`);else if(k===507)add(sign(S507,x,y,72));else if(k===406)add(`<div style="position:absolute;left:${x-28}px;top:${y-26}px;width:63px${dark?';filter:'+['1.5px 0','-1.5px 0','0 1.5px','0 -1.5px'].map(d=>`drop-shadow(${d} 0 #8b8d96)`).join(' '):''}">${S406}</div>`)
     else add(`<div style="position:absolute;left:${x-28}px;width:56px;text-align:center;top:${y-11}px;font:600 18px/22px SF;font-stretch:80%;color:var(--faint);font-variant-numeric:tabular-nums">${k}</div>`)})
   add(`<div class=words style="top:83px"><h1>No Context</h1><p>Small Mac apps,<br>named after error messages.</p></div>`)
 }

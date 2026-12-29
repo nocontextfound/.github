@@ -1,11 +1,11 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="img/banner-dark.png">
-  <img src="img/banner-light.png" width="100%" alt="No Context. Small Mac apps, named after error messages. A grid of HTTP error codes, where 429 and 507 are road signs and a black cat sits in the place of 406.">
+  <img src="img/banner-light.png" width="100%" alt="No Context. Small Mac apps, named after error messages. A grid of HTTP error codes, where 410, 429 and 507 are road signs and a black cat sits in the place of 406.">
 </picture>
 </p>
 
-Each app is named after the error that says what it helps with. All three are free, and work without an account.
+Each app is named after the error that says what it helps with. They’re all free, and none of them needs an account with us. 410 does need your own GitHub account, because that’s where it saves your projects.
 
 <table>
 <tr>
@@ -30,12 +30,19 @@ Each app is named after the error that says what it helps with. All three are fr
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://410.heyalex.dev"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/410-dark.png">
+  <img src="img/410-light.png" width="100%" alt="410 showing six projects as buildings in a town, with a green light for each day that’s backed up. One has work that’s only on this Mac.">
+</picture></a>
+<h3>410: Gone</h3>
+<p><b>Your projects, saved somewhere else too.</b><br>Backs up your projects folder to your own GitHub while you work, also what you haven’t committed, and says what’s still only on your Mac.</p>
+<p><a href="https://410.heyalex.dev"><b>410.heyalex.dev</b></a><br><sub>macOS 15 and up, with a GitHub account</sub></p>
+</td>
+<td width="50%" valign="top">
 <a href="https://406.heyalex.dev"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="img/406-dark.png">
   <img src="img/406-light.png" width="100%" alt="A black pixel cat on a shelf, next to boxes for the apps that belong to the day. Two others lie on the floor.">
 </picture></a>
-</td>
-<td width="50%" valign="top">
 <h3>406: Shoo Happens</h3>
 <p><b>A pixel cat that does what you tell it, mostly.</b><br>Say “lock to this for an hour,” and it sends every other app away. It can also remind you, hide things, and click and type in a window, if you let it. Officially, 406 is Not Acceptable.</p>
 <p><a href="https://406.heyalex.dev"><b>406.heyalex.dev</b></a><br><sub>macOS 15 and up</sub></p>
@@ -58,13 +65,17 @@ curl -fsSL https://507.heyalex.dev/install.sh | sh
 ```
 
 ```sh
+curl -fsSL https://410.heyalex.dev/install.sh | sh
+```
+
+```sh
 curl -fsSL https://406.heyalex.dev/install.sh | sh
 ```
 
-You can read the scripts of [429](https://429.heyalex.dev/install.sh), [507](https://507.heyalex.dev/install.sh) and [406](https://406.heyalex.dev/install.sh) first. Apple hasn’t checked any of them, because that takes a paid developer account. If you download one from its website instead, macOS blocks it the first time, and the website shows how to open it.
+You can read the scripts of [429](https://429.heyalex.dev/install.sh), [507](https://507.heyalex.dev/install.sh), [410](https://410.heyalex.dev/install.sh) and [406](https://406.heyalex.dev/install.sh) first. Apple hasn’t checked any of them, because that takes a paid developer account. If you download one from its website instead, macOS blocks it the first time, and the website shows how to open it.
 
 ### Good to know
 
-- **What’s on your Mac stays there.** By themselves, the apps only go online to look for a newer version. 429 can also show your limits on the web and your phone, if you sign in for that. And 406 can ask Claude Code, Codex or OpenCode for help, if you turn that on.
-- **You press the button.** 507 never clears anything by itself, and it asks before it does. 406 only touches your windows if you let it, and it’s made to ask before it sends, buys or deletes something.
+- **What’s on your Mac stays there, unless you set up something that sends it.** Until then, the apps only go online to look for a newer version. 410 is made to send your projects: to your own GitHub, and nowhere else. It starts once you’ve signed in, picked a folder and seen the plan. The repos it makes are private. 429 can also show your limits on the web and your phone, if you sign in for that. And 406 can ask Claude Code, Codex or OpenCode for help, if you turn that on.
+- **You press the button.** 507 never clears anything by itself, and it asks before it does. 406 only touches your windows if you let it, and it’s made to ask before it sends, buys or deletes something. 410 does back up by itself once you’ve set it up, but it doesn’t change your files, commits or branches.
 - **The code isn’t public,** so there’s none to find here. The apps are on their websites.
