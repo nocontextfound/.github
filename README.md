@@ -3,5 +3,5 @@
 `profile/README.md` is what people see on [github.com/nocontextfound](https://github.com/nocontextfound).
 
 - The banner is drawn by `art/banner.html`. Run `art/draw.sh <folder> codes` and copy the two pictures to `profile/img/banner-light.png` and `banner-dark.png`.
-- A new app gets its own road sign in the banner, in place of its number, and a place in the table.
+- A new app gets its own road sign in the banner, in place of its number, and a place in the table. 406 has no sign, so its cat sits there (`art/406.png`).
 - Pictures of the apps use made-up data.
