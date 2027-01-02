@@ -47,7 +47,7 @@ Each app is named after the error that says what it helps with. They’re all fr
 </picture></a>
 <h3>406: Shoo Happens</h3>
 <p><b>A pixel cat that does what you tell it, mostly.</b><br>Say “lock to this for an hour,” and it sends every other app away. It can also remind you, and click and type in a window, if you let it. Officially, 406 is Not Acceptable.</p>
-<p><b>New:</b> it learns. Say “learn to tell me the weather,” and Claude Code or Codex on your Mac writes the trick. You decide if it stays. Draw or describe a character, and the cat becomes it. You can also get a second cat, which does nothing for you.</p>
+<p><b>New:</b> it learns. Say “learn to tell me the weather,” and Claude Code or Codex on your Mac writes the trick. You decide if it stays. Draw or describe a character, and the cat becomes it. Say “fly,” and it grows wings and stays next to your mouse. You can also get a second cat, which does nothing for you.</p>
 <p><picture>
   <source media="(prefers-color-scheme: dark)" srcset="img/406-own-dark.png">
   <img src="img/406-own-light.png" width="252" alt="Three characters Claude drew from one line each: a dragon, a bee and a toaster.">
