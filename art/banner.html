@@ -42,7 +42,7 @@ if(v==='road'){
   g.putImageData(id,0,0)
   if(dark)for(let i=0;i<34;i++){g.fillStyle='#55575e';const x=rnd()*W|0,y=rnd()*34|0;if(Math.hypot(x-126,y-20)>14)g.fillRect(x,y,1,1)}
   for(const[x,s,w]of[[482,S429,88],[600,S507,102],[728,NC,118]]){const y=w===118?96:w===102?112:122;add(`<div class=post style="left:${x-3}px;top:${y}px;height:${219-y}px"></div>`+sign(s,x,y,w))}
-  add(`<div class=words style="top:40px"><h1>No Context</h1><p>Small Mac apps,<br>named after error messages.</p></div>`)
+  add(`<div class=words style="top:40px"><h1>No Context</h1><p>Small apps,<br>named after error messages.</p></div>`)
 }
 if(v==='codes'){
   const n=[300].concat([...Array(19).keys()].map(i=>400+i),[421,422,423,424,425,426,428,429,431,451,500,501,502,503,504,505,506,507,508,510])
@@ -50,13 +50,13 @@ if(v==='codes'){
   n.forEach((k,i)=>{const x=x0+(i%8)*cw,y=y0+(i/8|0)*ch
     if(k===300)add(`<div class=sign style="left:${x-27}px;top:${y-28}px;width:54px">${S300}</div>`);else if(k===429)add(sign(S429,x,y,62));else if(k===410)add(`<div class=sign style="left:${x-30}px;top:${y-33}px;width:60px">${S410}</div>`);else if(k===507)add(sign(S507,x,y,72));else if(k===406)add(`<div style="position:absolute;left:${x-28}px;top:${y-26}px;width:63px${dark?';filter:'+['1.5px 0','-1.5px 0','0 1.5px','0 -1.5px'].map(d=>`drop-shadow(${d} 0 #8b8d96)`).join(' '):''}">${S406}</div>`)
     else add(`<div style="position:absolute;left:${x-28}px;width:56px;text-align:center;top:${y-11}px;font:600 18px/22px SF;font-stretch:80%;color:var(--faint);font-variant-numeric:tabular-nums">${k}</div>`)})
-  add(`<div class=words style="top:83px"><h1>No Context</h1><p>Small Mac apps,<br>named after error messages.</p></div>`)
+  add(`<div class=words style="top:83px"><h1>No Context</h1><p>Small apps,<br>named after error messages.</p></div>`)
 }
 if(v==='stripes'){
   document.body.style.background='#fff';document.body.style.color='#111215'
   if(dark){document.body.style.background='#111215';document.body.style.color='#fff'}
   const f=dark?'#fff':'#111215'
   add(`<svg style="position:absolute;inset:0" width=830 height=270 viewBox="0 0 830 270"><clipPath id=k><circle cx=640 cy=135 r=262 /></clipPath><circle cx=640 cy=135 r=284 fill=none stroke="${f}" stroke-width=44 /><g clip-path="url(#k)"><g transform="translate(640 135) rotate(-45)" fill="${f}">${[-120,-52,16,84].map(y=>`<rect x=-330 y=${y} width=660 height=36 />`).join('')}</g></g></svg>`)
-  add(`<div class=words style="top:83px"><h1>No Context</h1><p style="color:inherit;opacity:.72">Small Mac apps,<br>named after error messages.</p></div>`)
+  add(`<div class=words style="top:83px"><h1>No Context</h1><p style="color:inherit;opacity:.72">Small apps,<br>named after error messages.</p></div>`)
 }
 </script>

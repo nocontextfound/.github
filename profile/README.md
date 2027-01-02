@@ -1,7 +1,7 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="img/banner-dark.png">
-  <img src="img/banner-light.png" width="100%" alt="No Context. Small Mac apps, named after error messages. A grid of HTTP error codes, where 300, 410, 429 and 507 are road signs and a black cat sits in the place of 406.">
+  <img src="img/banner-light.png" width="100%" alt="No Context. Small apps, named after error messages. A grid of HTTP error codes, where 300, 410, 429 and 507 are road signs and a black cat sits in the place of 406.">
 </picture>
 </p>
 
