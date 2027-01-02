@@ -1,7 +1,7 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="img/banner-dark.png">
-  <img src="img/banner-light.png" width="100%" alt="No Context. Small Mac apps, named after error messages. A grid of HTTP error codes, where 410, 429 and 507 are road signs and a black cat sits in the place of 406.">
+  <img src="img/banner-light.png" width="100%" alt="No Context. Small Mac apps, named after error messages. A grid of HTTP error codes, where 300, 410, 429 and 507 are road signs and a black cat sits in the place of 406.">
 </picture>
 </p>
 
@@ -55,13 +55,24 @@ Each app is named after the error that says what it helps with. They’re all fr
 <p><a href="https://406.heyalex.dev"><b>406.heyalex.dev</b></a> · <a href="#install-406">Install</a><br><sub>macOS 15 and up</sub></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://300.heyalex.dev"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/300-dark.png">
+  <img src="img/300-light.png" width="100%" alt="300 with a short note on the left, and the chess game it turned into on a pixel board, with its list of moves.">
+</picture></a>
+<h3>300: Multiple Choices</h3>
+<p><b>Turn any text into a chess game.</b><br>Each move says a bit of your note, and the game turns back into the same text. It hides a note, it doesn’t lock it.</p>
+<p><a href="https://300.heyalex.dev"><b>300.heyalex.dev</b></a> · <a href="https://300.heyalex.dev/api">API</a> · <a href="https://github.com/nocontextfound/300">Code</a><br><sub>A website, so there’s nothing to install</sub></p>
+</td>
+</tr>
 </table>
 
 <sub>The names and numbers in the pictures are examples.</sub>
 
 ### Install
 
-Paste the line of the app in Terminal. It downloads the app, checks it, and puts it in your Applications folder.
+300 runs in your browser. For the others, paste the line of the app in Terminal. It downloads the app, checks it, and puts it in your Applications folder.
 
 #### Install 429
 
@@ -91,6 +102,6 @@ You can read the scripts of [429](https://429.heyalex.dev/install.sh), [507](htt
 
 ### Good to know
 
-- **What’s on your Mac stays there, unless you set up something that sends it.** Until then, the apps only go online to look for a newer version. 410 is made to send your projects: to your own GitHub, and nowhere else. It starts once you’ve signed in, picked a folder and seen the plan. The repos it makes are private. 429 can also show your limits on the web and your phone, if you sign in for that. And 406 can ask Claude Code, Codex or OpenCode for help, if you turn that on. A trick it learned can go online too, but only to the sites it named before you kept it.
+- **What’s on your Mac stays there, unless you set up something that sends it.** Until then, the Mac apps only go online to look for a newer version. 410 is made to send your projects: to your own GitHub, and nowhere else. It starts once you’ve signed in, picked a folder and seen the plan. The repos it makes are private. 429 can also show your limits on the web and your phone, if you sign in for that. And 406 can ask Claude Code, Codex or OpenCode for help, if you turn that on. A trick it learned can go online too, but only to the sites it named before you kept it. What you write on 300’s page stays in your browser. Its API, for programs, does get the text, and doesn’t keep it.
 - **You press the button.** 507 never clears anything by itself, and it asks before it does. 406 only touches your windows if you let it, and it’s made to ask before it sends, buys or deletes something. 410 does back up by itself once you’ve set it up, but it doesn’t change your files, commits or branches.
-- **The code isn’t public,** so there’s none to find here. The apps are on their websites.
+- **Only 300’s code is public,** [here](https://github.com/nocontextfound/300). The Mac apps are on their websites.
